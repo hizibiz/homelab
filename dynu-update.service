@@ -1,0 +1,7 @@
+[Unit]
+Description=Dynu Dynamic DNS Update Service
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/dynu-update.pl
